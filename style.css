@@ -6,16 +6,16 @@
 
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: #f5f6fa;
+  background: #f0f4f8;
   color: #333;
   line-height: 1.7;
 }
 
 header {
-  background: #1a1a2e;
+  background: #0d1b2a;
   color: #fff;
   padding: 18px 0;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
 }
 
 header .container {
@@ -27,12 +27,12 @@ header .container {
 header .logo {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #e94560;
+  color: #64b5f6;
   text-decoration: none;
 }
 
 header nav a {
-  color: #ccc;
+  color: #b0c4de;
   text-decoration: none;
   margin-left: 24px;
   font-size: 0.95rem;
@@ -40,7 +40,7 @@ header nav a {
 }
 
 header nav a:hover {
-  color: #e94560;
+  color: #1e88e5;
 }
 
 .container {
@@ -50,7 +50,7 @@ header nav a:hover {
 }
 
 .hero {
-  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+  background: linear-gradient(135deg, #0d1b2a 0%, #102a43 55%, #1e3a5f 100%);
   color: #fff;
   text-align: center;
   padding: 72px 24px 60px;
@@ -64,7 +64,7 @@ header nav a:hover {
 
 .hero p {
   font-size: 1.1rem;
-  color: #aac4e0;
+  color: #90caf9;
   max-width: 600px;
   margin: 0 auto;
 }
@@ -80,17 +80,18 @@ header nav a:hover {
 .card {
   background: #fff;
   border-radius: 12px;
-  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+  box-shadow: 0 4px 18px rgba(13,27,42,0.1);
   padding: 36px 32px;
   max-width: 380px;
   flex: 1;
   min-width: 260px;
   transition: transform 0.2s, box-shadow 0.2s;
+  border-top: 4px solid #1e88e5;
 }
 
 .card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 28px rgba(0,0,0,0.13);
+  box-shadow: 0 8px 28px rgba(13,27,42,0.15);
 }
 
 .card-icon {
@@ -101,18 +102,18 @@ header nav a:hover {
 .card h2 {
   font-size: 1.25rem;
   margin-bottom: 10px;
-  color: #1a1a2e;
+  color: #0d1b2a;
 }
 
 .card p {
-  color: #666;
+  color: #555;
   font-size: 0.97rem;
   margin-bottom: 22px;
 }
 
 .btn {
   display: inline-block;
-  background: #e94560;
+  background: #1e88e5;
   color: #fff;
   padding: 10px 24px;
   border-radius: 6px;
@@ -123,11 +124,11 @@ header nav a:hover {
 }
 
 .btn:hover {
-  background: #c73652;
+  background: #1565c0;
 }
 
 .page-header {
-  background: linear-gradient(135deg, #1a1a2e, #0f3460);
+  background: linear-gradient(135deg, #0d1b2a, #1e3a5f);
   color: #fff;
   padding: 52px 24px 40px;
   text-align: center;
@@ -139,14 +140,14 @@ header nav a:hover {
 }
 
 .page-header p {
-  color: #aac4e0;
+  color: #90caf9;
   font-size: 0.98rem;
 }
 
 .content {
   background: #fff;
   border-radius: 12px;
-  box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+  box-shadow: 0 4px 18px rgba(13,27,42,0.08);
   margin: 40px auto;
   padding: 48px 52px;
   max-width: 860px;
@@ -154,10 +155,10 @@ header nav a:hover {
 
 .content h2 {
   font-size: 1.18rem;
-  color: #1a1a2e;
+  color: #0d1b2a;
   margin: 32px 0 10px;
   padding-bottom: 6px;
-  border-bottom: 2px solid #f0f0f0;
+  border-bottom: 2px solid #e3edf7;
 }
 
 .content h2:first-child {
@@ -181,7 +182,7 @@ header nav a:hover {
 }
 
 .content a {
-  color: #e94560;
+  color: #1e88e5;
   text-decoration: none;
 }
 
@@ -190,18 +191,18 @@ header nav a:hover {
 }
 
 .effective-date {
-  background: #f0f4ff;
-  border-left: 4px solid #e94560;
+  background: #e8f1fc;
+  border-left: 4px solid #1e88e5;
   padding: 12px 18px;
   border-radius: 0 8px 8px 0;
   margin-bottom: 28px;
   font-size: 0.93rem;
-  color: #555;
+  color: #333;
 }
 
 footer {
-  background: #1a1a2e;
-  color: #888;
+  background: #0d1b2a;
+  color: #789;
   text-align: center;
   padding: 28px 24px;
   font-size: 0.9rem;
@@ -209,13 +210,13 @@ footer {
 }
 
 footer a {
-  color: #aac4e0;
+  color: #90caf9;
   text-decoration: none;
   margin: 0 10px;
 }
 
 footer a:hover {
-  color: #e94560;
+  color: #1e88e5;
 }
 
 @media (max-width: 600px) {
